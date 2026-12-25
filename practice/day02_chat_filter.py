@@ -39,7 +39,7 @@ def clean_messages(messages):
     cleaned = []
     for msg in messages:
         role = msg["role"].strip().lower()
-        content = msg["content"].strip().lower()
+        content = msg["content"].strip()
         if content == "":
             continue
         else:
