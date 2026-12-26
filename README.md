@@ -18,3 +18,4 @@ python-ai-daily/
 | 2026-12-22 | Day 01 · AI 推理日志速度统计器 | 函数返回值、防除0、字典遍历、极值统计 | `practice/day01_log_stats.py` |
 | 2026-12-24 | Day 02 · AI 聊天记录清洗与角色分组统计 | 字符串清洗、空值过滤、字典分组计数、函数串联 | `practice/day02_chat_filter.py` |
 | 2026-12-25 | Day 03 · 笔记关键词检索与引擎 Token 汇总 | 不区分大小写检索、`or` 条件、元组解包、字典 `.get()` 累加 | `practice/day03_search_and_sum.py` |
+| 2026-12-26 | Day 04 · 词频统计与 Top-K 排行榜 | `.split()`、`.get()` 频次统计、`items()` + `lambda` 排序切片 | `practice/day04_top_k_ranker.py` |
