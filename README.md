@@ -22,3 +22,4 @@ python-ai-daily/
 | 2026-12-27 | Day 05 · 面向对象入门 `ChatSession` 类 | `class`、`__init__`、`self`、类与对象隔离、方法互调 | `practice/day05_chat_class.py` |
 | 2026-12-28 | Day 06 · 面向对象 + 安全 JSON 持久化库 | `class` 方法封装、`with open`、`json.load/dump`、双异常兜底 | `practice/day06_json_store.py` |
 | 2026-12-29 | Day 07 · Python 异步并发与 `httpx` 实战 | `async/await`、`asyncio.gather` 3倍提速、`httpx.AsyncClient` | `practice/day07_async_concurrency.py` |
+| 2026-12-30 | Day 08 · 密码加盐哈希与迷你用户认证类 | PBKDF2-SHA256、随机盐 `secrets`、`hmac.compare_digest`、`AuthManager` 类 | `practice/day08_password_auth.py` |
