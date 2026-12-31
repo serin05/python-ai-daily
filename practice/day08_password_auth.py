@@ -44,7 +44,7 @@ def hash_password(password: str) -> str:
 #    - 返回安全比对结果：hmac.compare_digest(new_hash, saved_hash)
 def verify_password(password: str, stored: str) -> bool:
     # 请在下面写出 TODO 1-2（写完删掉 pass！）：
-    if":" not in stored:
+    if ":" not in stored:
         return False
     salt, saved_hash = stored.split(":", 1)
     new_hash = _pbkdf2_hex(password, salt)
