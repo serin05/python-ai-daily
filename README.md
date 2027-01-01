@@ -24,3 +24,4 @@ python-ai-daily/
 | 2026-12-29 | Day 07 · Python 异步并发与 `httpx` 实战 | `async/await`、`asyncio.gather` 3倍提速、`httpx.AsyncClient` | `practice/day07_async_concurrency.py` |
 | 2026-12-30 | Day 08 · 密码加盐哈希与迷你用户认证类 | PBKDF2-SHA256、随机盐 `secrets`、`hmac.compare_digest`、`AuthManager` 类 | `practice/day08_password_auth.py` |
 | 2026-12-31 | Day 09 · JWT 登录令牌签发与黑客攻防实验 | `PyJWT`、`HS256`、`exp` 过期控制、防篡改与双异常拦截 | `practice/day09_jwt_token.py` |
+| 2027-01-01 | Day 10 · FastAPI + JWT + `Depends` 接口鉴权闭环 | `HTTPBearer`、`Depends` 守门员、`HTTPException 401`、`TestClient` 6 项全测 | `practice/day10_fastapi_jwt_auth.py` |
